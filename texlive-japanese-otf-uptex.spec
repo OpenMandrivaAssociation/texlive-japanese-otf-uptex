@@ -3,10 +3,10 @@
 Name:		texlive-japanese-otf-uptex
 Epoch:		1
 Version:	0.18
-Release:	4
+Release:	5
 Summary:	Support for Japanese OTF files in upLaTeX
 Group:		Publishing
-URL:		https://www.ctan.org/tex-archive/language/japanese/japanese-otf-uptex
+URL:		https://ctan.org/pkg/japanese-otf-uptex
 License:	OTHER-FREE
 Source0:	http://mirrors.ctan.org/systems/texlive/tlnet/archive/japanese-otf-uptex.tar.xz
 Source1:	http://mirrors.ctan.org/systems/texlive/tlnet/archive/japanese-otf-uptex.doc.tar.xz
